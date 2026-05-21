@@ -1,2 +1,2 @@
-Welcome to the WebTool wiki!
+Welcome to the WebTool wiki!  
 Go to the Installation Page for information on how to install WebTool
